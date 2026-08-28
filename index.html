@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
+
+    <title>Domain Takeover - Proof of Concept</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background:
+                radial-gradient(circle at top, #0b1f1a 0%, #050807 45%, #020303 100%);
+            color: #d7ffe8;
+            font-family: "Courier New", monospace;
+            min-height: 100vh;
+        }
+
+        .container {
+            width: 85%;
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 70px 20px;
+        }
+
+        .terminal {
+            background: rgba(3, 10, 8, 0.92);
+            border: 1px solid #1f7a55;
+            box-shadow:
+                0 0 25px rgba(0, 255, 153, 0.12),
+                inset 0 0 30px rgba(0, 255, 153, 0.03);
+            padding: 40px;
+            border-radius: 8px;
+        }
+
+        .top-line {
+            color: #53ffb1;
+            font-size: 14px;
+            letter-spacing: 2px;
+            margin-bottom: 30px;
+        }
+
+        h1 {
+            color: #00ff99;
+            font-size: 48px;
+            margin-bottom: 10px;
+            text-shadow: 0 0 12px rgba(0, 255, 153, 0.35);
+        }
+
+        h2 {
+            color: #7fffd4;
+            font-size: 21px;
+            font-weight: normal;
+            margin-bottom: 35px;
+        }
+
+        h3 {
+            color: #45d6ff;
+            margin-top: 35px;
+            margin-bottom: 15px;
+        }
+
+        p {
+            color: #b7cfc5;
+            line-height: 1.8;
+            font-size: 15px;
+        }
+
+        .researcher {
+            margin: 35px 0;
+            padding: 20px;
+            border-left: 3px solid #00ff99;
+            background: rgba(0, 255, 153, 0.04);
+        }
+
+        .researcher-name {
+            color: #ffffff;
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        .highlight {
+            color: #00ff99;
+        }
+
+        .cyan {
+            color: #45d6ff;
+        }
+
+        .status {
+            color: #6cff9d;
+            font-weight: bold;
+        }
+
+        hr {
+            border: none;
+            border-top: 1px solid #15382b;
+            margin: 35px 0;
+        }
+
+        .command {
+            color: #65ffaf;
+            margin-top: 25px;
+            font-size: 14px;
+        }
+
+        .cursor {
+            display: inline-block;
+            width: 8px;
+            height: 16px;
+            background: #00ff99;
+            vertical-align: middle;
+            animation: blink 1s infinite;
+        }
+
+        footer {
+            margin-top: 40px;
+            color: #608276;
+            font-size: 13px;
+        }
+
+        @keyframes blink {
+            0%, 50% {
+                opacity: 1;
+            }
+
+            51%, 100% {
+                opacity: 0;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                width: 92%;
+                padding: 30px 10px;
+            }
+
+            .terminal {
+                padding: 25px 18px;
+            }
+
+            h1 {
+                font-size: 34px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="terminal">
+
+            <div class="top-line">
+                [ SECURITY RESEARCH / RESPONSIBLE DISCLOSURE ]
+            </div>
+
+            <h1>DOMAIN TAKEOVER</h1>
+
+            <h2>
+                Proof of Concept Successfully Demonstrated
+            </h2>
+
+            <p>
+                This page demonstrates that the affected domain or subdomain
+                can be controlled due to an insecure, dangling, or improperly
+                configured DNS and hosting reference.
+            </p>
+
+            <div class="researcher">
+
+                <p>
+                    Proof of Concept demonstrated by:
+                </p>
+
+                <div class="researcher-name">
+                    Karan Kedarnath Doiphode
+                </div>
+
+                <p>
+                    Security Researcher
+                </p>
+
+            </div>
+
+            <hr>
+
+            <h3>Proof of Control</h3>
+
+            <p>
+                <span class="cyan">Researcher:</span>
+                Karan Kedarnath Doiphode
+            </p>
+
+            <p>
+                <span class="cyan">Finding:</span>
+                Domain / Subdomain Takeover
+            </p>
+
+            <p>
+                <span class="cyan">Status:</span>
+                <span class="status">CONFIRMED</span>
+            </p>
+
+            <p>
+                <span class="cyan">Purpose:</span>
+                Authorized Security Testing and Responsible Disclosure
+            </p>
+
+            <hr>
+
+            <h3>Security Impact</h3>
+
+            <p>
+                The affected hostname appears to reference an external resource
+                that is no longer properly controlled by the organization.
+            </p>
+
+            <p>
+                If left unresolved, an unauthorized party may potentially claim
+                the referenced resource and serve arbitrary content through a
+                trusted organizational hostname.
+            </p>
+
+            <hr>
+
+            <h3>Responsible Disclosure Notice</h3>
+
+            <p>
+                This page exists exclusively as a
+                <span class="highlight">Proof of Concept</span>
+                for security validation and responsible disclosure.
+            </p>
+
+            <p>
+                No credentials, authentication tokens, personal information,
+                payment information, cookies, or other sensitive data are
+                collected or stored.
+            </p>
+
+            <p>
+                No phishing forms, redirects, malware, tracking mechanisms,
+                or malicious scripts are deployed.
+            </p>
+
+            <hr>
+
+            <h3>Recommended Remediation</h3>
+
+            <p>
+                Review the affected DNS configuration and remove any obsolete,
+                dangling, or unclaimed records.
+            </p>
+
+            <p>
+                Any external hosting resource referenced by the DNS record
+                should remain under organizational control or the corresponding
+                DNS entry should be removed.
+            </p>
+
+            <div class="command">
+                root@security-research:~$ takeover_status --verified
+                <span class="cursor"></span>
+            </div>
+
+            <footer>
+                <p>
+                    Domain Takeover Proof of Concept
+                </p>
+
+                <p>
+                    Demonstrated by Karan Kedarnath Doiphode
+                </p>
+
+                <p>
+                    Security Researcher | Responsible Disclosure
+                </p>
+            </footer>
+
+        </div>
+
+    </div>
+
+</body>
+
+</html>
